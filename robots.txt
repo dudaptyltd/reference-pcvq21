@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dudaptyltd.github.io/reference-pcvq21/sitemap.xml
